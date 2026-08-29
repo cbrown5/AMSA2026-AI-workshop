@@ -3,6 +3,9 @@
 reports/*.html
 reports/*_files/
 
+*.html
+*.xlsx
+
 # DOCS
 ##########
 #*.[hH][tT][mM][lL]
